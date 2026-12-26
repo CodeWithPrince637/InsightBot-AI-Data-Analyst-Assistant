@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-groq
+langchain-core
+langchain-community
+python-dotenv
+faiss-cpu
+sentence-transformers
+pypdf
+pandas
+openpyxl
