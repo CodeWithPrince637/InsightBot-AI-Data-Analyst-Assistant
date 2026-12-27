@@ -1,4 +1,5 @@
 # InsightBot - AI Data Analyst Assistant
+**Live App:** https://insightbot-anish-ranjan.streamlit.app
 
 I built InsightBot for a common problem in data analytics. We spend a lot of time searching inside long PDF reports to find one answer. This app lets you upload a PDF or CSV file and ask questions in plain English. For PDF files, it answers only from the document and also tells the page number, so you can verify the answer yourself.
 
