@@ -9,3 +9,5 @@ sentence-transformers
 pypdf
 pandas
 openpyxl
+langchain-huggingface
+langchain-text-splitters
